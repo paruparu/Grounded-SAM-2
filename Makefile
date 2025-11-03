@@ -33,5 +33,6 @@ run:
 	-v /tmp/.X11-unix:/tmp/.X11-unix \
 	-v "${PWD}":/home/appuser/Grounded-SAM-2 \
 	-e DISPLAY=$DISPLAY \
+	--shm-size=16G \
 	--name=gsa \
 	--ipc=host -it grounded_sam2:1.0
